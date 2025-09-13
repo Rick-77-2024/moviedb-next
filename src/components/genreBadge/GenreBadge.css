@@ -1,0 +1,16 @@
+
+.genre-badge {
+    font-size: 14px;
+    transition: 0.3s ease;
+    display: inline-block;
+    margin-right: 4px;
+}
+
+.genre-badge:hover {
+    color: #d9e70b;
+}
+
+.genre-badge.active {
+    color: #fd0808;
+    font-weight: bold;
+}

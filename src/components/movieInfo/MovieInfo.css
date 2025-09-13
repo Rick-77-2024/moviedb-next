@@ -1,0 +1,64 @@
+
+.wrapper {
+    width: 100vh;
+}
+
+.blur {
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 50vw;
+    min-height: 500px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding-left: 30px;
+    color: rgb(16 175 114);
+    box-sizing: border-box;
+    isolation: isolate;
+    overflow-x: hidden;
+}
+
+.blur > h1 {
+    font-size: 46px;
+    margin-top: 360px;
+}
+
+.movie-genres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 0;
+    margin: 10px 0;
+    list-style: none;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 50px;
+}
+
+.official-site-button {
+    display: inline-block;
+    margin-top: 10px;
+    background-color: #039bc6;
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    width: fit-content;
+}
+
+.official-site-button:hover {
+    background-color: #039bc6;
+}
+
+.movie-overview {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-top: 20px;
+}
