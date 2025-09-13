@@ -12,7 +12,6 @@ const GenreBadge = ({isActive = false, name}: GenreBadgeProps) => {
         <>
             <span className={`genre-badge ${isActive ? 'active' : ''}`}>{name}</span>
         </>
-
     );
 };
 

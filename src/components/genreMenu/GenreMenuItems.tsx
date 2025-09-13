@@ -31,7 +31,6 @@ function GenreList() {
     );
 };
 
-
 const GenreListWithSuspense = () => (
     <Suspense fallback={null}>
         <GenreList />
